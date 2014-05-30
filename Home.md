@@ -23,7 +23,7 @@ _por Alexsandro Carvalho (alexsandroccarv@ccarvalho.net)_
 `git clone git://github.com/Patent2net/Patent2Net.git`
 
 ## Usando o Patent2Net
-**ir para o diretório **
+**ir para o diretório**
 
 `cd patents2net/Current`
 
