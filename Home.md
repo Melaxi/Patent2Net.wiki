@@ -21,6 +21,8 @@ _por Alexsandro Carvalho (alexsandroccarv@ccarvalho.net)_
 **Baixando o Patent2Net**
 
 `git clone git://github.com/Patent2net/Patent2Net.git`
+`git clone git://github.com/55minutes/python-epo-ops-client.git`
+
 
 ## Usando o Patent2Net
 **ir para o diretório**
