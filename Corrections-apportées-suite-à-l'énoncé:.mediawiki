@@ -5,20 +5,20 @@ révisions de développement. L'outil vous permettra de suggérer des
 révisions de publications (que je contrôlerai, vous ne pouvez pas faire
 de bêtises donc zéro stress, je dois en sus accréditer votre compte).
 Cette étape vous donnera également le droit de contribuer au Wiki.
->-------------------------------------------------<
+
 2) Si vous avez la moindre question --> sur le Wiki. En français (en
 respect de la loi Toubon et pour contribuer à la francophonie). D'autres
 se chargeront bien un jour de la version anglaise ^_^. N'hésitez pas à
 user de votre bon sens de spécialiste de l'information pour classer
 correctement vos questions (rubriques ou pages...comme vous voulez mais
 classés selon : installation, FAQ, boggues et erreurs à minima).
->-------------------------------------------------<
+
 3) Enfin, vous pouvez commencer. En lançant compile.bat vous obtiendrez
 une distribution fonctionnelle de patent2net et utilisable sans python
 dans le répertoire dist.
 Avant de soumettre une modification relancez là. Exemptez le répertoire
 dist de tout upload sur git.
->-------------------------------------------------<
+
 4) Dans le répertoire développement vous trouverez des fichiers
 P2N-nomDeReseau.py.
 Ils sont une déclinaison vite faite de P2N-v5.py qui génère le réseau de
@@ -55,11 +55,10 @@ faire planter, l'éditer à la main pour qu'elle fonctionne, puis
 l'injecter dans le python pour qu'il l'écrire correctement)...
 5) toute amélioration autre (CSS, HTML) sera considérée comme bonus.
 
------------------------------------------------------------------------------------------------
-------------------------------------  Réponses  -----------------------------------------------
+                                                 Réponses  
+
 1) et 2) ok
->-------------------------------------------------<
->-------------------------------------------------<
+ 
 3) La version Patent2net compilée:
 Corrections à faire dans le dossier distW32 hébergé sur github:
 *On modifie les noms:
@@ -86,14 +85,13 @@ DataDirectory: FoieGras
 -----
 La requête se fait sur "foie gras": le fichier à lancer n'est pas compile.bat mais CollectETraite.bat et on obtient les données.
 
->-------------------------------------------------<
->-------------------------------------------------<
 4)
 4.0) et 4.1)
-Impossible de réaliser la demande telle quelle:
-A-Corrections à faire dans le dossier development:
+Impossible de réaliser la demande telle quelle
 
-==========>Première étape:
+Corrections à faire dans le dossier development:
+
+>Première étape:
 *ajouter dans le dossier le fichier cles-epo.txt avec le login et la clé 
 *ouvrir requete.cql et mettre à jour la requête si ce n'est déjà fait:
 
@@ -138,7 +136,7 @@ Solution:
 l 20 ndf= sys.argv[1] ne marche pas, on le met en commentaire.
 
 et ajout de:
-#On récupère la requête et les noms des fichiers de travail
+On récupère la requête et les noms des fichiers de travail
 with open("requete.cql", "r") as fic:
     contenu = fic.readlines()
     for lig in contenu:
@@ -156,10 +154,10 @@ with open("requete.cql", "r") as fic:
 
 Test de lancement: On lance OPSGAtherPatentsV2.py , on obtient les données sauf les réseaux gephi.
 
->-------------------------------------------------<
+
 On obtient les réseaux gephi un par un en lançant les fichiers P2N-nomdureseau.py les uns après les autres.
 Bug pour dans P2N-Families.py et P2N-FamiliesHierarc.py avec le fichier OPS2NetUtils2.py, que je laisserai de côté pour le moment car non indiqué dans la consigne.
->-------------------------------------------------<
+
 
 ==========> Troisième étape:
 Objectif: nettoyage et bibliothèque de fonctions pour les fichiers P2N-nomdureseau.py exceptés P2N-Families.py et P2N-FamiliesHierarc.py 
@@ -282,7 +280,7 @@ Traceback (most recent call last):
   File "C:/MESPROGS/Patent2net/Development/P2N-ApplicantsCrossTech.py", line 403, in <module>
     G.node[ListeNoeuds.index(noeud)]['category'] = attr['label']
 KeyError: 'label'
->>> 
+
 -----
 P2N-Applicants.py:ok fichier FoieGras_Applicants.gexf
 Conclusion des tests,
@@ -292,9 +290,8 @@ ExtractClassificationSimple l 162 ce qui fait bugger P2N-Families.py et P2N-Fami
 
 Pendant les phases de test j'ai nettoyé en partie tous les "restes" de scripts qui ont été ensuite regroupé dans les bibliothéques.
 J'ai pas eu le temps de régler les deux derniers problèmes et ils n'étaient pas nommés dans la consigne.
->-------------------------------------------------<
->-------------------------------------------------<
-
+                                                                                                        
+                                                                                                       
 4.2) En ayant travaillé sur les exports, j'ai cassé l'URL associé aux
 inventeurs : il convient de rajouter un espace entre le NomPrénom de
 l'inventeur pour que celui-ci fonctionne. réparez ceci (et propagez la
