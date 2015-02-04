@@ -1,4 +1,4 @@
-Enoncé:
+                                                 énoncé  
 1) connexion et identification à GitHub. Installez le client de votre
 choix et clonez P2N sur vos machines. GitHub est un outil de gestion de
 révisions de développement. L'outil vous permettra de suggérer des
@@ -55,8 +55,7 @@ faire planter, l'éditer à la main pour qu'elle fonctionne, puis
 l'injecter dans le python pour qu'il l'écrire correctement)...
 5) toute amélioration autre (CSS, HTML) sera considérée comme bonus.
 
-                                                 Réponses  
-
+                                                Réponses                          
 1) et 2) ok
  
 3) La version Patent2net compilée:
