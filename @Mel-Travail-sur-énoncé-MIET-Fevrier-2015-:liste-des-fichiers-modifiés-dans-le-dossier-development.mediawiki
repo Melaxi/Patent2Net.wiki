@@ -22,5 +22,52 @@ Update P2N-V5.py
 
 Create P2NBiblio.py
 
+Liste avec les liens correspondant:
+
+
+*Update P2N-Families.py
+
+https://github.com/Melaxi/Patent2Net/commit/bcf13c40318ae0ae6026b07a3a9cce1a72ef9326
+
+*Update P2N-FamiliesHierarc.py
+https://github.com/Melaxi/Patent2Net/commit/ae745dad3cc05109b5196d5738744419f86a5a06
+
+*Update P2N-InventorCrossTech.py
+
+https://github.com/Melaxi/Patent2Net/commit/82911aeaaf7d1dde2f25620ad407238a20330020
+
+*Update P2N-V5.py
+
+https://github.com/Melaxi/Patent2Net/commit/29207fe1ed09b54f65ee9cd2a59874f172004d8f
+
+**Create P2NBiblio.py
+
+https://github.com/Melaxi/Patent2Net/commit/0041a71b5ea1af7ec5171880fdcb0720326825bc
+
+*Update OPS2NetUtils2.py
+
+https://github.com/Melaxi/Patent2Net/commit/a4a36221e9fb80646d0a00cc7fcfab54ecaab318
+
+*Update OPSGatherPatentsv2.py
+
+https://github.com/Melaxi/Patent2Net/commit/fca40517ea712439f1179216faa0da3aa4874532
+
+*Update P2N-Applicants.py
+
+https://github.com/Melaxi/Patent2Net/commit/b60b762eaaa7571ffe23942b8c47c0af57ac8e13
+
+*Update P2N-ApplicantsCrossTech.py
+
+https://github.com/Melaxi/Patent2Net/commit/610b7ec9494f6543fbec36dfa0ebc5df75113960
+
+*Update P2N-Authors.py
+
+https://github.com/Melaxi/Patent2Net/commit/9cba2914ad42a56455391872c1661c26edaa2498
+
+Update P2N-AuthorsApplicants.py
+
+https://github.com/Melaxi/Patent2Net/commit/69297ceeec11e81bb09063db51f170e9720ec6bb
+
+
 
 
