@@ -2,25 +2,6 @@ Rendu devoir : Liste des fichiers modifiés dans le dossier development
 
 lien github: https://github.com/Melaxi/Patent2Net
 
-Update OPS2NetUtils2.py 
-
-Update P2N-Applicants.py 
-
-Update P2N-ApplicantsCrossTech.py 
-
-Update P2N-Authors.py 
-
-Update P2N-AuthorsApplicants.py
-
-Update P2N-Families.py
-
-Update P2N-FamiliesHierarc.py
-
-Update P2N-InventorCrossTech.py
-
-Update P2N-V5.py
-
-Create P2NBiblio.py
 
 Liste avec les liens correspondant:
 
