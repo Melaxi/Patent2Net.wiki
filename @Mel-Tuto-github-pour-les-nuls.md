@@ -10,6 +10,7 @@ Aide github en anglais (pour l'install sous windows)
 https://help.github.com/articles/set-up-git/#platform-windows
 
 Aide github en anglais( pour faire une fork(fourche))
-en gros il faut copier la version de Patent2Net dans son compte et ensuite on peut éditer et proposer les modifs, pour faire simple, vaut mieux se limiter à ça que de se lancer dans les lignes de commande...
-
 https://help.github.com/articles/fork-a-repo/
+
+En gros il faut copier la version de Patent2Net dans son compte et ensuite on peut éditer et proposer les modifs, pour faire simple il vaut mieux se limiter à ça que de se lancer dans les lignes de commande...
+Lien pour Patent2Net: https://github.com/Patent2net/Patent2Net , copier une fourche sur son propre compte: cliquer sur le bouton fork en haut à droite et hop!!
