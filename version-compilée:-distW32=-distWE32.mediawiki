@@ -1,0 +1,26 @@
+La version Patent2net compilée:
+
+Corrections à faire dans le dossier distW32 hébergé sur github:
+*On modifie les noms:
+distW32 devient distWE32
+patent2Net2 devient Patent2Net
+
+**On ajoute cles-epo.txt avec le login et la clé 
+Comment créer cles-epo.txt?
+=>écrire en haut de page : Consumer Key,Consumer Secret Key 
+Comment obtenir Consumer Key et Consumer Secret Key ?
+=> inscription sur http://www.epo.org/searching/free/ops_fr.html
+création d'un compte en bas de page
+A-se loger et faire add new app : PatentToNet
+B-on sélectionne Patent2net et on obtient les clef de l'application :
+C-on  crée un fichier cles-epo.txt avec un éditeur par exemple notepad
+
+***ouvrir requete.cql et mettre à jour la requête:
+-----
+#insert below your request in cql format as done in the example
+#insert also a compliant name (no space or special characters) for 
+the "patents universe" corresponding to the request
+request: "foie gras"
+DataDirectory: FoieGras
+-----
+La requête se fait sur "foie gras": le fichier à lancer n'est pas compile.bat mais CollectETraite.bat et on obtient les données.
